@@ -110,3 +110,4 @@
 - [Appendix C — Interview Questions](Appendices/Appendix_C_Interview_Questions.md)
 - [Appendix D — Best Practices](Appendices/Appendix_D_Best_Practices.md)
 - [Appendix E — Cheat Sheets](Appendices/Appendix_E_Cheat_Sheets.md)
+- [Appendix F — VSCode Setup](Appendices/Appendix_F_VSCode_Setup.md)
